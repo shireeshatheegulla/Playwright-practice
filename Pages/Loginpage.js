@@ -4,6 +4,7 @@ export class LoginPage{
         this.username=page.locator("#user-name");
         this.password=page.locator("#password");
         this.loginbutton=page.locator("#login-button");
+        this.errorMessage=page.locator("[data-test='error']");
     }
     async login(username,password){
         await this.page.goto("https://www.saucedemo.com/");
